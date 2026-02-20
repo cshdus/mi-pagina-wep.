@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Alejandro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hola, bienvenido al mejor sitio web de piezas para su vehículo, taller y lavandería</h1>
+        <p>Servicios de calidad para tu motor</p>
+    </header>
+
+    <main class="contenedor-principal">
+        
+        <section class="tarjeta">
+            <div class="contenido-tarjeta">
+                <a href="precios.html">
+                    <img src="foto1.jpg" class="img-mini" style="cursor: pointer;" title="Ver precios">
+                </a>
+                
+                <div class="info-texto">
+                    <p class="titulo-negro-lado">Repuestos originales para todas las marcas.</p>
+                    <p style="font-size: 0.8rem; color: #888; margin-top: 5px;">(Toca la foto para ver precios)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tarjeta">
+            <div class="contenido-tarjeta">
+                <img src="foto2.jpg" class="img-mini">
+                <p>Servicio de mecánica especializada.</p>
+            </div>
+        </section>
+
+        <section class="tarjeta">
+            <div class="contenido-tarjeta">
+                <img src="foto3.jpg" class="img-mini">
+                <p>Revisión de frenos y seguridad.</p>
+            </div>
+        </section>
+
+        <section class="tarjeta">
+            <h2 class="titulo-rojo">Mira nuestro taller en acción</h2>
+            <div class="video-contenedor">
+                <video controls>
+                    <source src="tu-video.mp4" type="video/mp4">
+                    Tu navegador no soporta videos.
+                </video>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="modalGaleria" class="modal" style="display: none;">
+        <div class="modal-box">
+            <span class="cerrar" onclick="cerrarGaleria()">&times;</span>
+            <h3 style="color: #d32f2f;">Galería</h3>
+            <div class="grid-fotos">
+                <img src="foto1.jpg" style="width: 100%; border-radius: 10px;">
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/584122451699" class="btn-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function abrirGaleria() { document.getElementById("modalGaleria").style.display = "flex"; }
+        function cerrarGaleria() { document.getElementById("modalGaleria").style.display = "none"; }
+    </script>
+</body>
+</html>

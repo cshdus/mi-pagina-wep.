@@ -1,0 +1,179 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* PORTADA ROJA PEQUEÑA */
+header {
+    background: #b30000;
+    color: white;
+    width: 100%;
+    padding: 15px 0 50px 0;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+header h1 { font-size: 1.1rem; max-width: 90%; margin: 0 auto; }
+header p { font-size: 0.7rem; opacity: 0.8; margin: 5px 0 0 0; }
+
+/* CONTENEDOR DE TARJETAS */
+.contenedor-principal {
+    width: 80%; 
+    max-width: 900px; 
+    margin-top: 30px; 
+    margin-left: 20px; 
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* LA TARJETA BLANCA */
+.tarjeta {
+    background: white;
+    padding: 40px; 
+    border-radius: 45px;
+    /* Sombra más profunda y suave */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15); 
+    /* Un borde muy sutil para definir la ventana */
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+/* Efecto extra: cuando pases el mouse, la ventana se eleva un poquito */
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* --- ESTILO DE ESCALERA MODERNO --- */
+.galeria-escalera {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 0; /* Más espacio para que no choque al subir/bajar */
+    flex-wrap: wrap;
+}
+
+/* El efecto de subir y bajar */
+.galeria-escalera .mini-item:nth-child(odd) {
+    transform: translateY(-25px); /* Sube los impares */
+}
+
+.galeria-escalera .mini-item:nth-child(even) {
+    transform: translateY(25px);  /* Baja los pares */
+}
+
+/* Estilo de cada cajita de producto */
+.mini-item {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+    width: 140px; /* Tamaño fijo para que la escalera sea uniforme */
+}
+
+/* Efecto al pasar el mouse */
+.mini-item:hover {
+    transform: scale(1.1) translateY(0) !important; /* Se centra y agranda */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    z-index: 10;
+}
+
+.mini-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 10px;
+}
+
+.mini-item p {
+    font-size: 0.9rem;
+    margin: 5px 0;
+    font-weight: 400;
+}
+
+.mini-item span {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #27ae60;
+}
+
+/* BOTÓN VOLVER */
+.boton-volver {
+    display: inline-block;
+    margin-top: 30px;
+    color: #b30000;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #b30000;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.boton-volver:hover {
+    background: #b30000;
+    color: white;
+}
+
+/* ESTILOS RESTANTES */
+.img-mini {
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.titulo-rojo {
+    color: #d32f2f;
+    font-weight: 400;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.video-contenedor video {
+    width: 100%;
+    border-radius: 25px;
+}
+
+/* --- BOTÓN DE WHATSAPP FLOTANTE --- */
+.btn-whatsapp {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.1);
+    background-color: #20ba5a;
+    color: white;
+}
